@@ -1,2 +1,2 @@
 # Free-Film-Android
-Cinema Go is a modern Android entertainment app for discovering movies, exploring content, and enjoying a seamless movie-watching experience.
+Empire Zona Go is a modern Android entertainment app for discovering movies, exploring content, and enjoying a seamless movie-watching experience.
